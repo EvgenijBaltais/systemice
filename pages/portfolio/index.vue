@@ -18,7 +18,7 @@
 			<div class = "content-box portfolio-block">
 				<div class = "videos-example">
 					<h1 class = "videos-title">Видео с примерами нашей работы</h1>
-					<p class = "videos-info">Команда Systemice подготовила и осуществила съемки различных проектов 2021 году. Была проделана огромная работа, чтобы мероприятие состоялось в лучшем виде!</p>
+					<p class = "videos-info">Команда Systemice подготовила и осуществила съемки различных проектов. Была проделана огромная работа, чтобы мероприятие состоялось в лучшем виде!</p>
 				</div>
 				<div class="videos-example" @click = "startVideo($event)" :style="{backgroundImage: `url(${require('../../assets/images/videos/12-no-dates.png')})`}">
 					<iframe class="YoutubeVideo" width="100%" height="100%" style = "display: block;margin: 0 auto;" data-src="https://rutube.ru/play/embed/e92bdd079990a831c30e6220145c0f33/" frameBorder="0" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
